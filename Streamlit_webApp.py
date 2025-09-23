@@ -72,12 +72,12 @@ st.write("### Payment Schedule :")
 payments_df = df[["Year", "Remaining Balance"]].groupby("Year").min()
 st.line_chart(payments_df)
 
-#css element for background color
+#css element for background img
 st.markdown(
     """
     <style>
     .stApp {
-        background-image: url("bgimg.jpg");
+        background-image: url("https://github.com/SRlNlVASAN/Streamlit_WebApp/blob/main/bgimg.jpg?raw=true");
         background-size: cover;
     }
     </style>
