@@ -1,6 +1,6 @@
 # Home Loan EMI Calculator 🏡
 
-[Try the app Here 👉](https://srlnlvasan-streamlit-webapp-streamlit-webapp-ibfftb.streamlit.app/)
+Try the app 👉 [Here](https://srlnlvasan-streamlit-webapp-streamlit-webapp-ibfftb.streamlit.app/)
 
 This Streamlit app calculates monthly home loan EMIs based on user inputs and shows a repayment schedule chart. It's a useful tool for Indian home buyers to quickly estimate their monthly payments and total interest.
 ---
