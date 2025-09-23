@@ -2,8 +2,8 @@
 
 Try the app 👉 [Here](https://srlnlvasan-streamlit-webapp-streamlit-webapp-ibfftb.streamlit.app/)
 
-This Streamlit app calculates monthly home loan EMIs based on user inputs and shows a repayment schedule chart. It's a useful tool for Indian home buyers to quickly estimate their monthly payments and total interest.
----
+> This Streamlit app calculates monthly home loan EMIs based on user inputs and shows a repayment schedule chart. It's a useful tool for Indian home buyers to quickly estimate their monthly payments and total interest.
+
 ## Features
 
 - Input fields to enter:
@@ -21,7 +21,6 @@ This Streamlit app calculates monthly home loan EMIs based on user inputs and sh
   - Year-wise graph of remaining loan balance over time
 - Styled with a background image for better presentation
 
----
 
 ## How to run
 
@@ -29,5 +28,3 @@ This Streamlit app calculates monthly home loan EMIs based on user inputs and sh
 2. Save the above code in a `.py` file (e.g., `home_loan_emi_calculator.py`).
 3. Run the app using terminal: Streamlit run <filename>
 4. The app opens in the browser where you can input your loan details and see calculated EMIs along with the repayment schedule.
-
----
